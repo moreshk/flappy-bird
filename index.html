@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flappy Bird - Space</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="panel left-panel">
+      <video id="camera" playsinline></video>
+      <canvas id="pose-overlay"></canvas>
+    </div>
+    <div class="panel right-panel">
+      <canvas id="game"></canvas>
+      <div id="countdown-overlay" class="hidden">5</div>
+    </div>
+  </div>
+  <div id="start-screen">
+    <h1>Flappy Bird — Space</h1>
+    <p>Flap your arms to fly · Clap to start</p>
+    <button id="start-btn">Launch</button>
+  </div>
+  <div id="game-over" class="hidden">
+    <h2>Mission Over</h2>
+    <p>Score: <span id="final-score">0</span></p>
+    <button id="restart-btn">Try Again</button>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/pose/pose.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+  <script src="js/pose.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
